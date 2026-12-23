@@ -6,6 +6,9 @@ conductor/
 .DS_Store
 *.log
 GEMINI.md
+CLAUDE.md
+CLAUDE.local.md
+.claude/
 .agents/
 .gemini/
 skills-lock.json
